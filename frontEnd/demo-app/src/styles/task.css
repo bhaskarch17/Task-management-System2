@@ -1,0 +1,278 @@
+/* TASK CARD */
+/* 
+.task-card {
+  display: grid;
+  grid-template-columns: 2fr 1fr auto;
+  align-items: center;
+
+  background: rgba(255, 255, 255, 0.05);
+  padding: 12px 15px;
+  border-radius: 12px;
+} */
+
+/* TITLE */
+
+/* .task-title-box h4 {
+  margin: 0;
+  font-size: 15px;
+} */
+
+/* STATUS */
+
+/* .task-status-box span {
+  font-size: 13px;
+  text-transform: capitalize;
+}
+
+/* BUTTONS */
+
+/* .task-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.task-actions button {
+  width: 32px;
+  height: 32px;
+
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 14px;
+}
+
+.task-actions button:first-child {
+  background: #38bdf8;
+  color: white;
+}
+
+.task-actions button:last-child {
+  background: #ef4444;
+  color: white;
+} */ 
+
+/* MOBILE */
+
+/* @media (max-width: 600px) {
+  .task-card {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .task-actions {
+    justify-content: flex-start;
+  }
+} */
+
+
+/* GLOBAL (safe only for this page scope) */
+  .task-page {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 20px;
+    color: #fff;
+    font-family: "Segoe UI", sans-serif;
+  }
+
+  /* TITLE */
+  .task-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+  }
+
+  /* FORM */
+   .task-form {
+    display: flex;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  }
+
+  .task-form input,
+  .task-form select {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: #0f172a;
+    color: white;
+  } 
+
+  /* BUTTON */
+   .task-form button {
+    padding: 12px 16px;
+    border: none;
+    border-radius: 10px;
+    background: #38bdf8;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .task-form button:hover {
+    background: #0ea5e9;
+    transform: scale(1.05);
+  } 
+
+  /* FILTER */
+    .filter-row {
+    margin: 15px 0;
+  }
+
+  .filter-row select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: #1e293b;
+    color: white;
+  } */ 
+
+  /* TASK LIST */
+.task-list {
+  display: flex;
+  flex-direction: column;
+  margin-top: 10px;
+}
+
+.task-card {
+  margin-bottom: 12px;
+}
+  /* CARD */
+.task-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+
+  background: rgba(255, 255, 255, 0.05);
+  padding: 10px 14px;
+  border-radius: 12px;
+}
+
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.task-title-box h4 {
+  margin: 0;
+  font-size: 15px;
+}
+
+.task-status-box span {
+  font-size: 13px;
+  text-transform: capitalize;
+}
+
+/* BUTTONS RIGHT SIDE */
+
+  .task-card:hover {
+    transform: translateY(-3px);
+    background: rgba(255, 255, 255, 0.08);
+  }
+
+  /* INFO */
+  .task-info h4 {
+    margin: 0;
+    font-size: 16px;
+  }
+
+  .task-info span {
+    font-size: 12px;
+    text-transform: capitalize;
+  }
+
+  /* STATUS */
+  .pending {
+    color: #facc15;
+  }
+
+  .completed {
+    color: #4ade80;
+  }
+
+  /* ACTIONS */
+
+.task-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.task-actions button {
+  width: 32px;
+  height: 32px;
+
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+  .task-actions button:first-child {
+    background: #38bdf8;
+    color: white;
+  }
+
+  .task-actions button:first-child:hover {
+    background: #0ea5e9;
+  }
+
+  .task-actions button:last-child {
+    background: #ef4444;
+    color: white;
+  }
+
+  .task-actions button:last-child:hover {
+    background: #dc2626;
+  }
+
+  .task-card {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+/* RESPONSIVE */
+/* @media (max-width: 600px) { */
+
+  /* .task-form {
+    flex-direction: column;
+  } */
+
+  /* .task-card {
+    flex-direction: row;  */
+    /* keep same line */
+    /* align-items: center;
+    justify-content: space-between;
+  } */
+
+  /* .task-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap;
+}
+
+  .task-actions {
+    width: auto;
+    justify-content: flex-end;
+  } */
+
+/* } */

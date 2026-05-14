@@ -1,0 +1,102 @@
+.login-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+.login-card {
+  width: 360px;
+  padding: 40px;
+  border-radius: 16px;
+  background: #111827;
+  color: white;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.login-form input {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+}
+
+.login-form button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #38bdf8;
+  color: white;
+  cursor: pointer;
+}
+
+.login-footer {
+  margin-top: 10px;
+  text-align: center;
+}
+
+
+
+/* FULL PAGE CENTER */
+/* .auth-container {
+  width: 100%;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+
+  position: relative;
+  z-index: 1;
+} */
+
+/* CARD */
+/* .auth-card {
+  width: 360px;
+  padding: 40px;
+  border-radius: 16px;
+
+  background: #111827;
+  color: white;
+
+  position: relative;
+  z-index: 2;
+} */
+
+/* FORM */
+/* .auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+} */
+
+/* .auth-form input {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+} */
+
+/* BUTTON */
+/* .auth-form button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #38bdf8;
+  color: white;
+  cursor: pointer;
+} */
+
+/* FOOTER */
+/* .auth-footer {
+  margin-top: 15px;
+  text-align: center;
+} */

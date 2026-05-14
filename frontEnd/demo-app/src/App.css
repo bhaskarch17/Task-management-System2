@@ -1,0 +1,287 @@
+/* .appbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: rgba(30, 41, 59, 0.95);
+  backdrop-filter: blur(10px);
+
+  position: sticky;
+  top: 0;
+  z-index: 9999;  */
+  /* 🔥 THIS FIXES CLICK ISSUE */
+/* } */
+
+/* LEFT */
+/* .nav-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-left a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-left a:hover {
+  color: #38bdf8;
+} */
+
+/* RIGHT */
+/* .nav-right {
+  position: relative;
+} */
+
+/* BUTTON */
+/* .profile-btn {
+  background: #38bdf8;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+} */
+
+/* DROPDOWN */
+/* .profile-dropdown {
+  position: absolute;
+  right: 0;
+  top: 45px;
+  width: 220px;
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 10px;
+  z-index: 10000;
+}
+
+.logout-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  background: red;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+} */
+
+/* 2nd dashboard */
+/* App.css */
+
+/* App.css */
+
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f5f7fb;
+} */
+
+/* MAIN LAYOUT */
+
+/* .app {
+  display: flex;
+  min-height: 100vh;
+} */
+
+/* SIDEBAR */
+
+/* .sidebar {
+  width: 250px;
+  background: white;
+  padding: 25px;
+  border-right: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  color: #111827;
+}
+
+.sidebar-menu {
+  list-style: none;
+}
+
+.sidebar-menu li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  margin-bottom: 12px;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+  color: #4b5563;
+  font-weight: 500;
+}
+
+.sidebar-menu li:hover {
+  background: #eef2ff;
+  color: #4f46e5;
+}
+
+.active {
+  background: #4f46e5;
+  color: white !important;
+} */
+
+/* MAIN CONTENT */
+
+/* .main {
+  flex: 1;
+  padding: 25px;
+} */
+
+/* HEADER */
+
+/* .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.search-box input {
+  width: 320px;
+  padding: 13px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 14px;
+  outline: none;
+  background: white;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.project-btn {
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.profile {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #ddd6fe;
+} */
+
+/* DASHBOARD GRID */
+
+/* .dashboard-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 22px;
+} */
+
+/* LEFT SECTION */
+
+/* .left-section {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+} */
+
+/* STATS CARDS */
+/* ================= STATS GRID ================= */
+
+body {
+  pointer-events: auto !important;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+/* CARD */
+.stats-card {
+  background: white;
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+}
+
+.stats-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.stats-title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* BOXES */
+.stats-content {
+  display: flex;
+  justify-content: space-between;
+}
+
+.stats-box {
+  text-align: center;
+  background: #f9fafb;
+  padding: 14px;
+  border-radius: 12px;
+  flex: 1;
+  margin-right: 10px;
+}
+
+.stats-box:last-child {
+  margin-right: 0;
+}
+
+.stats-box h2 {
+  font-size: 22px;
+  color: #111827;
+}
+
+/* ================= CHART ================= */
+.chart-card {
+  background: white;
+  border-radius: 20px;
+  padding: 24px;
+  min-height: 380px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+}
+
+/* ================= BOTTOM GRID ================= */
+.bottom-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.employee-card,
+.priority-card {
+  background: white;
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .stats-grid,
+  .bottom-grid {
+    grid-template-columns: 1fr;
+  }
+}
